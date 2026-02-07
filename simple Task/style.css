@@ -1,0 +1,114 @@
+@font-face {
+    font-family: Velmaryc;
+    src: url(/Fonts/HelloChristmas-1Ge70.ttf);
+}
+
+@font-face {
+    font-family: AvelineEleganza;
+    src: url(/Fonts/GRANDE\ MONICA.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+#main{
+    height : 100%;
+    width : 100%;
+}
+
+#nav{
+    padding: 10px 30px;
+    margin-left: 20px;     
+}
+
+#nav a{
+    margin-right: 30px;
+    font-size: 25px;
+    color: black;
+    text-decoration: none;
+    font-weight: 300px;
+}
+
+#main > h1{
+    padding-left: 70px;
+    font-size: 300px;
+    font-weight: lighter;
+}
+
+#btmleft{
+    position: absolute;
+    width: 300px;
+    bottom: 20%;
+    left: 3%;
+}
+
+#btmleft h3{
+    font-size: 20px;
+}
+
+#btmleft p{
+    font-size: 18px;
+    margin-top: 5px;
+}
+
+#btmleft h4{
+    margin-top: 30px;
+    font-size: 20px;
+}
+#btmbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 50px;
+    position: absolute;
+    bottom: 0%;
+    width: 100%;
+    
+    /* left: 3%; */
+
+}
+
+#btmbar h1{
+    font-family: Velmaryc;
+    font-size: 40px;
+    font-style: italic;
+}
+
+#btmbar a{
+    color: black;
+    font-family: AvelineEleganza;
+    font-size: 32px;
+
+}
+#btmbar a span{
+  content: "\2192";
+}
+
+
+#main > img{
+    position: absolute;
+    height: 400px;
+}
+
+#main #first{
+    top: 45%;
+    left: 35%;
+    height: 300px;
+}
+
+#main #second{
+    top: 70%;
+    left: 45%;
+    height: 150px;
+    width: 160px;
+}
+#main #third{
+    top: 33%;
+    left: 53%;
+}
